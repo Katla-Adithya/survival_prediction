@@ -1,0 +1,9 @@
+pandas 
+numpy
+setuptools
+apache-airflow-providers-postgres
+sqlalchemy
+psycopg2
+scikit-learn
+imbalanced-learn
+redis
